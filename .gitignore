@@ -1,0 +1,17 @@
+# Documenti dell'utente e risultati: non vanno versionati
+file/*
+!file/.gitkeep
+result/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
